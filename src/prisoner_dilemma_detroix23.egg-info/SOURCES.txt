@@ -1,0 +1,11 @@
+LICENSE.md
+README.md
+pyproject.toml
+src/prisoner_dilemma_detroix23/__init__.py
+src/prisoner_dilemma_detroix23/__main__.py
+src/prisoner_dilemma_detroix23/definitions.py
+src/prisoner_dilemma_detroix23/duel.py
+src/prisoner_dilemma_detroix23.egg-info/PKG-INFO
+src/prisoner_dilemma_detroix23.egg-info/SOURCES.txt
+src/prisoner_dilemma_detroix23.egg-info/dependency_links.txt
+src/prisoner_dilemma_detroix23.egg-info/top_level.txt
