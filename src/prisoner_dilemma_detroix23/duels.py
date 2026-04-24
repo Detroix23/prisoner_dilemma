@@ -30,15 +30,17 @@ class Duel:
 		self.player2 = player2
 		# Set context.
 		self.player1.duel = self
+		self.player1.identifier = 1
 		self.player2.duel = self
+		self.player2.identifier = 2
 
 	def __str__(self) -> str:
 		return f"""Duel.
 result: s1={self.player1.score}, s2={self.player2.score}
 history:
-- player1: 
+- player1 {self.player1.name}: 
 {self.player1.display_history()}
-- player2: 
+- player2 {self.player2.name}: 
 {self.player2.display_history()}
 """
 

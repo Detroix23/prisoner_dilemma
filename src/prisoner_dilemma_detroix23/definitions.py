@@ -5,5 +5,10 @@
 
 from typing import Callable
 
-Strategy = Callable[[], bool]
-""" Returns `True` to _collaborate_, `False` to _cheat_. """
+History = list[tuple[bool, int]]
+Strategy = Callable[[History, History], bool]
+""" 
+From the player `History` (1) and the opponent `History` (2), decide a play.
+
+Returns `True` to _collaborate_, `False` to _cheat_. 
+"""

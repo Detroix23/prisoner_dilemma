@@ -21,8 +21,8 @@ def test_duels1() -> None:
 	duel1 = duels.Duel(
 		rounds_max=5,
 		gains=defaults.RULE_I1_G3,
-		player1=defaults.PLAYER_RANDOM50.clone(),
-		player2=defaults.PLAYER_RANDOM50.clone(),
+		player1=defaults.PLAYER_COPYCAT.clone(),
+		player2=defaults.PLAYER_COPYCAT.clone(),
 	)
 
 	duel1.run()
