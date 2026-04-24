@@ -1,6 +1,6 @@
 """
 # Prisoner dilemma.
-/src/prisoner_dilemma_detroix23/duel.py
+/src/prisoner_dilemma_detroix23/duels.py
 """
 
 from prisoner_dilemma_detroix23 import rules, players
@@ -28,6 +28,19 @@ class Duel:
 		self.gains = gains
 		self.player1 = player1
 		self.player2 = player2
+		# Set context.
+		self.player1.duel = self
+		self.player2.duel = self
+
+	def __str__(self) -> str:
+		return f"""Duel.
+result: s1={self.player1.score}, s2={self.player2.score}
+history:
+- player1: 
+{self.player1.display_history()}
+- player2: 
+{self.player2.display_history()}
+"""
 
 	def run(self) -> tuple[int, int]:
 		"""
@@ -57,6 +70,8 @@ class Duel:
 
 			self.player1.score += gain1
 			self.player2.score += gain2
+			self.player1.update_history()
+			self.player2.update_history()
 			rounds += 1
 
 		return (self.player1.score, self.player2.score)

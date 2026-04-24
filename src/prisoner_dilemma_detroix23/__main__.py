@@ -3,7 +3,7 @@
 /src/prisoner_dilemma_detroix23/__main__.py
 """
 
-from prisoner_dilemma_detroix23 import defaults, players, duel
+from prisoner_dilemma_detroix23 import defaults, duels
 
 
 def main() -> None:
@@ -18,13 +18,14 @@ def test_duels1() -> None:
 	"""
 	Test dilemma duels.
 	"""
-	duel1 = duel.Duel(
+	duel1 = duels.Duel(
 		rounds_max=5,
 		gains=defaults.RULE_I1_G3,
-		player1=players.Player(defaults.ALWAYS_COLLABORATE),
-		player2=players.Player(defaults.ALWAYS_CHEAT),
+		player1=defaults.PLAYER_RANDOM50.clone(),
+		player2=defaults.PLAYER_RANDOM50.clone(),
 	)
 
-	print(f"duel1: {duel1.run()}")
+	duel1.run()
+	print(duel1)
 
 main()
